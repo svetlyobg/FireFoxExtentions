@@ -5,6 +5,7 @@
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/svetlyobg/FireFoxExtentions)
 ![GitHub issues](https://img.shields.io/github/issues/svetlyobg/FireFoxExtentions)
 ![Twitter Follow](https://img.shields.io/twitter/follow/svkosev?style=social)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Svetlozar%20Kosev-0A66C2?logo=linkedin&logoColor=white)](https://bg.linkedin.com/in/svetlozar-kosev-m-sc-it-278058144)
 
 [Български](#български) · [English](#english)
 
