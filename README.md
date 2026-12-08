@@ -1,4 +1,24 @@
-FireFoxExtentions
+# FireFoxExtentions
+
+![License](https://img.shields.io/github/license/svetlyobg/FireFoxExtentions)
+![GitHub repo size](https://img.shields.io/github/repo-size/svetlyobg/FireFoxExtentions)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/svetlyobg/FireFoxExtentions)
+![GitHub issues](https://img.shields.io/github/issues/svetlyobg/FireFoxExtentions)
+![Twitter Follow](https://img.shields.io/twitter/follow/svkosev?style=social)
+
+[Български](#български) · [English](#english)
+
+## English
+
+A personal, curated list of Firefox add-ons I use or recommend, grouped by topic (General, Privacy, ...). Each entry has a short description and a link to its page on addons.mozilla.org. The full list is below.
+
+## Български
+
+Личен подбран списък с добавки (add-ons) за Firefox, които използвам или препоръчвам, групирани по теми (General, Privacy, ...). Всеки запис има кратко описание (на английски) и линк към страницата му в addons.mozilla.org. Пълният списък е по-долу.
+
+## License / Лиценз
+
+MIT, see [LICENSE](LICENSE).
 
 # General
 
